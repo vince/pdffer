@@ -134,7 +134,7 @@ class Window(Adw.ApplicationWindow):
         menu.append_section(None, sec)
         header.pack_end(Gtk.MenuButton(icon_name="open-menu-symbolic", menu_model=menu,
                                        primary=True, tooltip_text="Main Menu"))
-        self.save_btn = Gtk.Button(icon_name="document-save-symbolic",
+        self.save_btn = Gtk.Button(icon_name="pdffer-save-symbolic",
                                    action_name="win.save", tooltip_text="Save (Ctrl+S)")
         header.pack_end(self.save_btn)
 
